@@ -8,7 +8,7 @@ I'm passionate about building products that are fast, useful, and impactful. Fro
 🔹 API Design & Integration
 🔹 OSINT & Research Tools
 🔹 Automation & Developer Utilities
-🔹 Hackathon Projects & Open Source
+
 
 ---
 
